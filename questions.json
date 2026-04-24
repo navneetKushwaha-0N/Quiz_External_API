@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "question": "What is JavaScript?",
+    "options": ["Language", "Library", "Framework"],
+    "answer": "Language"
+  },
+  {
+    "id": 2,
+    "question": "What is Node.js?",
+    "options": ["Runtime", "Database", "Framework"],
+    "answer": "Runtime"
+  }
+]
