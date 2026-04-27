@@ -10,5 +10,233 @@
     "question": "What is Node.js?",
     "options": ["Runtime", "Database", "Framework"],
     "answer": "Runtime"
+  },
+  {
+    "id": 3,
+    "question": "Which keyword is used to declare a variable?",
+    "options": ["var", "int", "define"],
+    "answer": "var"
+  },
+  {
+    "id": 4,
+    "question": "Which company developed JavaScript?",
+    "options": ["Microsoft", "Netscape", "Google"],
+    "answer": "Netscape"
+  },
+  {
+    "id": 5,
+    "question": "What does DOM stand for?",
+    "options": ["Document Object Model", "Data Object Model", "Digital Object Model"],
+    "answer": "Document Object Model"
+  },
+  {
+    "id": 6,
+    "question": "Which method is used to print in console?",
+    "options": ["console.log()", "print()", "log()"],
+    "answer": "console.log()"
+  },
+  {
+    "id": 7,
+    "question": "Which symbol is used for comments in JS?",
+    "options": ["//", "#", "<!--"],
+    "answer": "//"
+  },
+  {
+    "id": 8,
+    "question": "Which data type is NOT primitive?",
+    "options": ["Object", "String", "Number"],
+    "answer": "Object"
+  },
+  {
+    "id": 9,
+    "question": "Which method converts JSON to object?",
+    "options": ["JSON.parse()", "JSON.stringify()", "JSON.convert()"],
+    "answer": "JSON.parse()"
+  },
+  {
+    "id": 10,
+    "question": "Which method converts object to JSON?",
+    "options": ["JSON.parse()", "JSON.stringify()", "JSON.toObject()"],
+    "answer": "JSON.stringify()"
+  },
+  {
+    "id": 11,
+    "question": "Which keyword is used for constant?",
+    "options": ["const", "let", "var"],
+    "answer": "const"
+  },
+  {
+    "id": 12,
+    "question": "Which operator is used for strict equality?",
+    "options": ["===", "==", "="],
+    "answer": "==="
+  },
+  {
+    "id": 13,
+    "question": "Which function delays execution?",
+    "options": ["setTimeout", "setInterval", "delay"],
+    "answer": "setTimeout"
+  },
+  {
+    "id": 14,
+    "question": "Which loop runs at least once?",
+    "options": ["do...while", "while", "for"],
+    "answer": "do...while"
+  },
+  {
+    "id": 15,
+    "question": "Which array method adds element at end?",
+    "options": ["push()", "pop()", "shift()"],
+    "answer": "push()"
+  },
+  {
+    "id": 16,
+    "question": "Which array method removes last element?",
+    "options": ["pop()", "shift()", "splice()"],
+    "answer": "pop()"
+  },
+  {
+    "id": 17,
+    "question": "Which keyword is used to define function?",
+    "options": ["function", "def", "func"],
+    "answer": "function"
+  },
+  {
+    "id": 18,
+    "question": "Which method finds element in array?",
+    "options": ["find()", "map()", "filter()"],
+    "answer": "find()"
+  },
+  {
+    "id": 19,
+    "question": "Which HTTP method is used to fetch data?",
+    "options": ["GET", "POST", "DELETE"],
+    "answer": "GET"
+  },
+  {
+    "id": 20,
+    "question": "Which HTTP method is used to send data?",
+    "options": ["POST", "GET", "PUT"],
+    "answer": "POST"
+  },
+  {
+    "id": 21,
+    "question": "What is Express.js?",
+    "options": ["Framework", "Library", "Database"],
+    "answer": "Framework"
+  },
+  {
+    "id": 22,
+    "question": "Which module handles file system in Node?",
+    "options": ["fs", "http", "path"],
+    "answer": "fs"
+  },
+  {
+    "id": 23,
+    "question": "Which module creates server in Node?",
+    "options": ["http", "fs", "url"],
+    "answer": "http"
+  },
+  {
+    "id": 24,
+    "question": "What is npm?",
+    "options": ["Package Manager", "Framework", "Runtime"],
+    "answer": "Package Manager"
+  },
+  {
+    "id": 25,
+    "question": "Which command installs package?",
+    "options": ["npm install", "npm start", "npm run"],
+    "answer": "npm install"
+  },
+  {
+    "id": 26,
+    "question": "Which status code means success?",
+    "options": ["200", "404", "500"],
+    "answer": "200"
+  },
+  {
+    "id": 27,
+    "question": "Which status code means not found?",
+    "options": ["404", "200", "301"],
+    "answer": "404"
+  },
+  {
+    "id": 28,
+    "question": "Which database is NoSQL?",
+    "options": ["MongoDB", "MySQL", "PostgreSQL"],
+    "answer": "MongoDB"
+  },
+  {
+    "id": 29,
+    "question": "Which is frontend library?",
+    "options": ["React", "Express", "Node"],
+    "answer": "React"
+  },
+  {
+    "id": 30,
+    "question": "Which hook is used for state in React?",
+    "options": ["useState", "useEffect", "useRef"],
+    "answer": "useState"
+  },
+  {
+    "id": 31,
+    "question": "Which hook runs side effects?",
+    "options": ["useEffect", "useState", "useMemo"],
+    "answer": "useEffect"
+  },
+  {
+    "id": 32,
+    "question": "What is JSX?",
+    "options": ["Syntax Extension", "Library", "Database"],
+    "answer": "Syntax Extension"
+  },
+  {
+    "id": 33,
+    "question": "Which prop passes data in React?",
+    "options": ["props", "state", "data"],
+    "answer": "props"
+  },
+  {
+    "id": 34,
+    "question": "Which method updates state?",
+    "options": ["setState", "updateState", "changeState"],
+    "answer": "setState"
+  },
+  {
+    "id": 35,
+    "question": "Which tool is used for version control?",
+    "options": ["Git", "npm", "Docker"],
+    "answer": "Git"
+  },
+  {
+    "id": 36,
+    "question": "Which command pushes code?",
+    "options": ["git push", "git pull", "git add"],
+    "answer": "git push"
+  },
+  {
+    "id": 37,
+    "question": "Which command pulls code?",
+    "options": ["git pull", "git push", "git commit"],
+    "answer": "git pull"
+  },
+  {
+    "id": 38,
+    "question": "Which tag creates link in HTML?",
+    "options": ["<a>", "<link>", "<href>"],
+    "answer": "<a>"
+  },
+  {
+    "id": 39,
+    "question": "Which CSS property changes color?",
+    "options": ["color", "background", "font"],
+    "answer": "color"
+  },
+  {
+    "id": 40,
+    "question": "Which CSS property sets layout flex?",
+    "options": ["display", "position", "float"],
+    "answer": "display"
   }
 ]

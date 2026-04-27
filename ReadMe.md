@@ -120,6 +120,7 @@ GET /api/random
 
 ```
 http://localhost:9493/api/random
+https://quiz-external-api.onrender.com/api/random 
 ```
 
 ### Example Response
